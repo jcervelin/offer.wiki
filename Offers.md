@@ -15,5 +15,5 @@
 
 ## Cancel offer
 ``` Javascript
-"5c2606d62be9ac82d9a1c119"
+5c2606d62be9ac82d9a1c119
 ```
