@@ -1,4 +1,4 @@
-# Save offer
+## Save offer
 
 
 ``` Javascript
@@ -11,4 +11,9 @@
   "price": 5.0,
   "startOffer": "21/12/2018"
 }
+```
+
+## Cancel offer
+``` Javascript
+"5c2606d62be9ac82d9a1c119"
 ```
