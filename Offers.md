@@ -35,7 +35,6 @@ PUT - http://localhost:8080/api/offers/5c2a29a32be9aca0d0ee604e
 ```
 RESPONSE
 ``` Javascript
-[
   {
     "id": "5c2a29a32be9aca0d0ee604e",
     "name": "Plate",
@@ -46,5 +45,4 @@ RESPONSE
     "currency": "GBP",
     "description": "Description of a product"
   }
-]
 ```
